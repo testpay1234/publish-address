@@ -1,5 +1,5 @@
 const latestUrls = [
-  { url: 'https://app.beadrama.com', label: '国内线路' },
+  { url: 'https://app.htchdx.cn', label: '国内线路' },
   { url: 'https://app.alialibeauty.com', label: '海外线路' },
   { url: 'https://drama2026.xyz', label: '最新中转地址' },
 ];
